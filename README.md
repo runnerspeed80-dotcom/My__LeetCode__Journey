@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/runnerspeed80-dotcom/My__LeetCode__Journey/tree/master/0643-maximum-average-subarray-i) |
 | [0977-squares-of-a-sorted-array](https://github.com/runnerspeed80-dotcom/My__LeetCode__Journey/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/runnerspeed80-dotcom/My__LeetCode__Journey/tree/master/1051-height-checker) |
+| [1512-number-of-good-pairs](https://github.com/runnerspeed80-dotcom/My__LeetCode__Journey/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/runnerspeed80-dotcom/My__LeetCode__Journey/tree/master/1672-richest-customer-wealth) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/runnerspeed80-dotcom/My__LeetCode__Journey/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Matrix
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/runnerspeed80-dotcom/My__LeetCode__Journey/tree/master/0066-plus-one) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/runnerspeed80-dotcom/My__LeetCode__Journey/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/runnerspeed80-dotcom/My__LeetCode__Journey/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1512-number-of-good-pairs](https://github.com/runnerspeed80-dotcom/My__LeetCode__Journey/tree/master/1512-number-of-good-pairs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -49,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/runnerspeed80-dotcom/My__LeetCode__Journey/tree/master/0387-first-unique-character-in-a-string) |
 | [1051-height-checker](https://github.com/runnerspeed80-dotcom/My__LeetCode__Journey/tree/master/1051-height-checker) |
+| [1512-number-of-good-pairs](https://github.com/runnerspeed80-dotcom/My__LeetCode__Journey/tree/master/1512-number-of-good-pairs) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -74,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/runnerspeed80-dotcom/My__LeetCode__Journey/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/runnerspeed80-dotcom/My__LeetCode__Journey/tree/master/0217-contains-duplicate) |
 | [0387-first-unique-character-in-a-string](https://github.com/runnerspeed80-dotcom/My__LeetCode__Journey/tree/master/0387-first-unique-character-in-a-string) |
+| [1512-number-of-good-pairs](https://github.com/runnerspeed80-dotcom/My__LeetCode__Journey/tree/master/1512-number-of-good-pairs) |
 ## String
 |  |
 | ------- |
